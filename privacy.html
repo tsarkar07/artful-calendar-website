@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Artful Calendar privacy policy"><title>Privacy Policy — Artful Calendar</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="site-header"><a class="wordmark" href="index.html">Artful <span>Calendar</span></a><nav><a href="index.html#about">About</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main class="legal">
+<p class="eyebrow">Your information</p><h1>Privacy Policy</h1>
+<p class="updated">Effective date: 28 December 2026</p>
+<div class="notice"><strong>Before publishing:</strong> Replace the contact placeholder below with a monitored email address. Confirm the descriptions of analytics, crash reporting and any other SDKs against the final production build.</div>
+<p>This Privacy Policy explains how Artful Calendar (“the app”), an independently developed calendar application, handles information when you use it. The app is designed to store calendar notes on your device and, if you choose to connect Google, synchronise calendar data using Google Drive.</p>
+
+<h2>1. Information the app handles</h2>
+<ul>
+<li><strong>Calendar content:</strong> Notes and note-position information that you create in the app. This content is stored locally on your device using browser/device storage (IndexedDB).</li>
+<li><strong>Account information:</strong> When you sign in with Google, Supabase Authentication processes the authentication session and account identifier needed to provide sign-in and account management.</li>
+<li><strong>Google connection credentials:</strong> To support background synchronisation, the app obtains Google offline access. A Google refresh token is sent to the app's server-side function and stored encrypted. The app does not intentionally expose this refresh token to other users.</li>
+<li><strong>Synchronised calendar data:</strong> If you connect Google Drive, the app reads and writes its calendar data file in the Google Drive application data area (`appDataFolder`). This is separate from the files you ordinarily see in your Drive.</li>
+<li><strong>Technical information:</strong> The service providers involved in authentication, hosting and synchronisation may process technical information such as IP address, request metadata and diagnostic information as part of operating and securing their services. The precise information depends on provider settings and should be checked before release.</li>
+</ul>
+
+<h2>2. How Google data is used</h2>
+<p>Artful Calendar requests the Google Drive `drive.appdata` scope. It uses this access only to store, retrieve, update and delete the app's own synchronised calendar data in the app-specific data area. The app does not need access to browse your ordinary Google Drive files.</p>
+<p>Google user data obtained through Google APIs is used to provide the app's user-facing calendar synchronisation and account-deletion features. It is not sold, used for advertising, or used to determine creditworthiness. Access is limited to the functionality described in this policy. Google API data is handled in accordance with the Google API Services User Data Policy, including its Limited Use requirements.</p>
+
+<h2>3. Local storage and offline use</h2>
+<p>Calendar notes are stored locally on the device so that the calendar can be used while offline. When a Google connection is available, the app can synchronise calendar data with the app-specific Google Drive storage area. Changes made offline are intended to synchronise when connectivity returns.</p>
+<p>Signing out does not itself mean that locally stored calendar notes are erased. If you share a device, use its device-level security and sign out when appropriate. Avoid signing into another account on a shared device unless you understand how local account data is separated.</p>
+
+<h2>4. Service providers</h2>
+<p>The app uses Supabase for authentication and server-side functions, and Google services for sign-in and the optional Google Drive synchronisation described above. These providers process information as needed to deliver their services and under their respective privacy terms. Review <a href="https://supabase.com/privacy" rel="noopener">Supabase's Privacy Policy</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
+
+<h2>5. Sharing and sale</h2>
+<p>The developer does not sell personal information. Information is processed by the service providers described in this policy to operate the app. Information may also be disclosed where required by law or where reasonably necessary to protect the app, its users or others against fraud, abuse or security incidents.</p>
+
+<h2>6. Retention and deletion</h2>
+<p>Calendar data remains on your device until you remove it or the app's local data is cleared. If Google synchronisation is enabled, the synchronised calendar file remains in the app-specific Google Drive area until it is overwritten or deleted.</p>
+<p>The app provides an account-deletion flow. When successfully completed, the app's server-side deletion process is designed to delete the associated Google Drive app-data file, remove the stored encrypted Google refresh token and delete the Supabase authentication account. The app also clears its local calendar data after the server confirms deletion. Data retained in provider backups or logs may persist for periods governed by the relevant provider's retention practices.</p>
+<p>To request help with account or data deletion, use the contact details below. Do not send passwords, access tokens or other authentication secrets.</p>
+
+<h2>7. Security</h2>
+<p>The app uses service-provider authentication and server-side handling for Google refresh tokens. Refresh tokens are encrypted before being stored by the app's backend. No method of electronic storage or transmission is completely secure; users should keep their devices and Google accounts protected.</p>
+
+<h2>8. Children's privacy</h2>
+<p>Artful Calendar is not designed specifically for children and the developer does not knowingly seek to collect personal information from children. If you believe a child has provided personal information in connection with the app, contact the developer.</p>
+
+<h2>9. International use</h2>
+<p>You may use the app from different countries. The service providers may process information in countries other than the country where you live, subject to their applicable safeguards and terms.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>This policy may be updated as the app changes. The latest version will be published on this page, with its effective date updated when material changes are made.</p>
+
+<h2>11. Contact</h2>
+<p>For privacy questions or data requests, contact the developer at: <strong>[ADD A MONITORED CONTACT EMAIL]</strong>.</p>
+</main>
+<footer class="site-footer"><a class="wordmark" href="index.html">Artful <span>Calendar</span></a><div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div><p>© 2027 Artful Calendar.</p></footer>
+</body></html>
